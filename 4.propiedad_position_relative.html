@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Position</title>
+    <style type="text/CSS">
+        #capa1 { background-color: lightgreen;
+            border: 1px solid blue;
+            position: relative; /*Por si sola no hace nada. Mueve la capa1 en relación a la zona que ocupa*/
+            top: 50px; /*Mueve la capa1 50px hacia abajo. Vemos que tapa a Parrafo 2*/
+            left: 30px; /*Mueve la capa1 30px hacia la derecha*/
+            z-index: -1; /*Controla la superposición de capas. Cuanto mayor es el valor, más arriba se muestra la capa. Si es positivo la capa queda encima, si es negativo la capa queda "debajo"*/
+        }
+    </style>
+</head>
+
+<body>
+    <p>Parrafo 1</p>
+    <div id="capa1">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Iusto fugiat autem modi voluptatem aut magnam cum, est
+        quibusdam, rerum mollitia nesciunt voluptas, ullam sapiente minima! Vero ea quaerat ut laboriosam?
+        Dignissimos, aut facilis? Recusandae repellendus sequi ducimus, odio placeat odit est impedit, id voluptates in
+        repellat? Quae, ad sit neque dicta consequuntur libero vel obcaecati excepturi quo rerum odio quasi.
+        Aperiam numquam accusamus, ab similique, consectetur eveniet porro sapiente sit ea mollitia dicta, ipsam nam ut
+        officiis possimus dolor commodi alias nulla sunt! Deserunt, molestiae asperiores debitis magnam repellat labore.
+    </div>
+    <p style="background-color: grey;">Parrafo 2</p>
+    <p><a href="index.html">Volver</a></p>
+</body>
+
+</html>
