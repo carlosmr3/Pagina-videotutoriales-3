@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ägora Estudio de Arquitectura</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 0;
+        }
+        nav {
+            background-color: brown;
+            display: flex;
+            justify-content: space-around;
+            padding: 10px;
+            
+        }
+        nav a {
+            color: white;
+            text-decoration: none;          
+        }
+        nav a:hover {
+            color: yellow;
+        }
+        header {
+            background-image: url(Apuntes/dibujo-tecnico.jpg);
+            height: 300px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-size: cover;           
+        }
+        #caja_central {            
+            text-align: center;
+        }
+        header h1 {
+            color: yellow;
+            text-shadow: 3px 3px 5px black;
+            font-size: 3em;
+        }
+        #contenedor-quienes {            
+            display: flex;
+        }
+        #contenedor-quienes #izqu{
+            width: 50%;
+        }
+        #contenedor-quienes #der{
+            width: 50%;
+            text-align: center;
+        }
+         #contenedor-quienes #der img{
+            width: 80%;
+        }
+        .titulo {
+            color: brown;
+            text-align: center;   
+        }
+        section#quienes-somos {
+            padding: 20px;
+        }
+        section#obras {
+            padding: 20px;
+            background-color: antiquewhite;
+        }
+        #contenedor-obras {
+            display: flex;
+            flex-wrap: wrap;
+            
+            
+        }
+        .obra {
+            width: 30%;            
+            text-align: center; 
+        }
+        .obra img {
+            width: 90%;
+        }
+        footer {
+            background-color: grey;
+            color: white;
+            padding: 20px;
+            display: flex;
+            flex-wrap: wrap;
+        }
+        footer #caja_superior {
+            width: 100%;
+            text-align: center;
+            border-bottom: 2px solid white;
+            padding: 10px;
+        }
+        footer .caja-inferior {
+            width: 33%;
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="#">Inicio</a>
+        <a href="#">Quienes Somos</a>
+        <a href="#">Obras</a>
+        <a href="#">Contacto</a>
+    </nav>
+    <header>
+        <div id="caja_central">
+            <h1>Ágora</h1>
+            <h2>Estudio de Arquitectura</h2>
+        </div>        
+    </header>
+    <section id="quienes-somos">
+        <h1 class="titulo">Quienes Somos</h1>
+        <div id="contenedor-quienes">
+            <div id="izqu">
+                <h1>Un equipo multidisciplinar y profesional</h1>
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Illo vero ullam expedita dolor, totam nulla commodi maiores pariatur ad deleniti vitae quod consequatur voluptatum laudantium soluta, facilis ipsum, maxime sint</p>
+            </div>
+            <div id="der">
+                <img src="Apuntes/arquitectos.jfif" alt="arquitectos">
+            </div>    
+        </div>
+    </section>
+    <section id="obras">
+        <h1 class="titulo">
+            Obras
+        </h1>
+        <div id="contenedor-obras">
+            <div class="obra">
+                <img src="Apuntes/casa-verona-fachada.jpg" alt="casa">
+                <p>Sevilla</p>
+            </div>
+            <div class="obra">
+                <img src="Apuntes/casa-verona-fachada.jpg" alt="casa">
+                <p>Madrid</p>
+            </div>
+            <div class="obra">
+                <img src="Apuntes/casa-verona-fachada.jpg" alt="casa">
+                <p>Barcelona</p>
+            </div>
+            <div class="obra">
+                <img src="Apuntes/casa-verona-fachada.jpg" alt="casa">
+                <p>Asturias</p>
+            </div>
+            <div class="obra">
+                <img src="Apuntes/casa-verona-fachada.jpg" alt="casa">
+                <p>Cádiz</p>
+            </div>
+            <div class="obra">
+                <img src="Apuntes/casa-verona-fachada.jpg" alt="casa">
+                <p>Valencia</p>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <p id="caja_superior">Contacte con nosotros. Trabajamos los 365 días del año.</p>
+        <div class="caja-inferior">
+            <h2>Enlaces</h2>
+            <a href="#">Facebook</a>
+            <a href="#">Instagram</a>
+            <a href="#">Twitter</a>
+        </div>
+        <div class="caja-inferior">
+            <h2>Estamos en</h2>
+            <p>Avda. Los Institutos</p>
+            <p>13600 Alcázar de San Juan</p>
+        </div>
+        <div class="caja-inferior">
+            <h2>Email</h2>
+            <p>agora@gmail.com</p>
+        </div>
+    </footer>
+</body>
+</html>

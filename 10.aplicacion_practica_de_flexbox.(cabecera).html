@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap');
+
+        * {
+            margin: 0;
+            box-sizing: border-box;
+            /*hace que las medidas sean totales*/
+        }
+
+        body {
+            font-family: 'Oswald', sans-serif;
+        }
+
+        nav {
+            background-color: midnightblue;
+            color: white;
+            font-family: Arial, Helvetica, sans-serif;
+            padding: 10px;
+            display: flex;
+            /*activa flexbox*/
+            justify-content: space-around;
+            /*distribuye los elementos a lo largo del eje horizontal con espacio alrededor*/
+        }
+
+        nav a {
+            /*estilo de los enlaces de nav*/
+            color: white;
+            text-decoration: none;
+        }
+
+        nav a:hover {
+            /*efecto al pasar el ratón por encima,*/
+            color: red;
+            font-weight: bold;
+            text-shadow: 3px 3px 5px white;
+        }
+
+        header {
+            background-image: url(Apuntes/business.jpg);
+            height: 400px;
+            display: flex;
+            /*activa flexbox*/
+            justify-content: center;
+            /*centra horizontalmente*/
+            align-items: center;
+            /*centra verticalmente*/
+        }
+
+        #titular {
+            text-align: center;
+        }
+
+        #titular h1 {
+            /*estilo del h1 dentro de titular*/
+            color: white;
+            text-shadow: 3px 3px 5px black;
+            font-size: 3em;
+        }
+
+        #titular h2 {
+            /*estilo del h2 dentro de titular*/
+            color: orange;
+            text-shadow: 3px 3px 5px black;
+        }
+
+        section#nuestros_clientes {
+            text-align: center;
+            padding: 20px;
+        }
+
+        section#nuestros_clientes img {
+            /*estilo de la imagen dentro de section con id nuestros_clientes*/
+            border-radius: 50%;
+            /*imagen redonda*/
+        }
+        .titulo {
+            /*estilo de los elementos con clase titulo*/
+            font-size: 0.9em;
+            color: purple;
+        }
+        footer {
+            background-color: grey;
+            height: 100px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+    </style>
+</head>
+
+<body>
+    <nav>
+        <a href="#">Quienes Somos</a>
+        <a href="#">Consultoría</a>
+        <a href="#">Diseño Web</a>
+        <a href="#">Dónde Estamos</a>
+        <a href="#">Contacto</a> 
+    </nav>
+    <header>
+        <div id="titular">
+            <h1>Bosco Business</h1>
+            <h2>Tu puerta al futuro</h2>
+        </div>
+    </header>
+    <section id="nuestros_clientes">
+        <h2 class="titulo">
+            Nuestros Clientes
+        </h2>
+        <img src="Apuntes/chica.jpg" alt="chica">
+        <h4>Bosco Business es la solución para mi empresa</h4>
+        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ut eum, voluptate magni error aperiam mollitia quos possimus velit natus dolore, laudantium doloribus perferendis autem! Optio, quod culpa? Pariatur, facilis rerum.</p>
+    </section>
+    <footer>
+        <p>&copy; 2024 Bosco Design S.L.</p>
+    </footer>
+</body>
+
+</html>
